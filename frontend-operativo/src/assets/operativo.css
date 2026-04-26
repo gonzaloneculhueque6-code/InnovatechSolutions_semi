@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Configuración de Pantalla Completa */
+.operativo-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background-color: #f4f7f9;
+  color: #333;
+  box-sizing: border-box;
+}
+
+/* Navbar de Innovatech Solutions */
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  background: #1a2b4c;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.brand { font-size: 1.2rem; }
+.app-type { color: #3498db; font-weight: normal; }
+
+/* Contenido Principal */
+.main-content {
+  padding: 100px 40px 40px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.content-header h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #1a2b4c;
+}
+
+.content-header p {
+  color: #666;
+  margin: 5px 0 0 0;
+}
+
+/* Tarjeta y Tabla */
+.card-operativa {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background-color: #f8fafc;
+  padding: 18px 25px;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  border-bottom: 2px solid #edf2f7;
+}
+
+td {
+  padding: 18px 25px;
+  border-bottom: 1px solid #edf2f7;
+  font-size: 1rem;
+}
+
+tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* Botones */
+.btn-primario {
+  background: #0062ff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primario:hover {
+  background: #0052d6;
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  background: none;
+  border: 1px solid #e2e8f0;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+/* Badges de Estado */
+.badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge.en-progreso { background: #fff3cd; color: #856404; }
+.badge.finalizado { background: #d4edda; color: #155724; }
+.no-data { text-align: center; color: #999; padding: 40px; }

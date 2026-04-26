@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  # Base de datos para el Backend Operativo
+  postgres-operativo:
+    image: postgres:15-alpine
+    container_name: postgres_operativo
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin123 # Puedes cambiar esta contraseña
+      POSTGRES_DB: db_innovatech_operativo
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data: # Esto guarda los datos para que no se borren si apagas Docker

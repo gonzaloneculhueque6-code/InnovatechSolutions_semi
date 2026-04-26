@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  background: #1a2b4c;
+  color: white;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 1000;
+}
+.brand { font-size: 1.2rem; }
+.app-type { color: #3498db; font-weight: normal; }
+.dashboard-container { padding-top: 100px !important; } /* Espacio para que la barra no tape el título */
+.dashboard-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f4f7f9;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+  flex-shrink: 0;
+}
+
+.dashboard-header h1 {
+  font-size: 2.8rem;
+  color: #1a2b4c;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  flex: 1;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 50px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-card {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.card-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  color: #555;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.numero-gigante {
+  font-size: 8rem;
+  font-weight: 700;
+  color: #0062ff;
+  margin: 10px 0;
+  line-height: 1;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 1.1rem;
+  margin-top: 15px;
+}
+
+.estados-card {
+  justify-content: center;
+}
+
+.estados-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.estado-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 20px;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  border: 1px solid #e2e8f0;
+}
+
+.estado-nombre {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.estado-cantidad {
+  background-color: #e6f0ff;
+  color: #0062ff;
+  font-weight: 700;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 1.4rem;
+}
