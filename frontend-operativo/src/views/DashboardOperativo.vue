@@ -20,7 +20,6 @@
         <button @click="irANuevoProyecto" class="btn-primario">
           <span class="icon">+</span> Nuevo Proyecto
         </button>
-        
       </header>
 
       <div class="card-operativa">
@@ -61,26 +60,33 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
-import { useRouter } from 'vue-router' // 1. Importamos el enrutador de Vue
+import { useRouter } from 'vue-router'
 import { obtenerProyectos } from '@/services/proyectoService'
 
+// Importamos el estilo CSS global para esta vista
 import '@/assets/operativo.css'
 
-const router = useRouter() // 2. Inicializamos el enrutador
+const router = useRouter()
 const proyectos = ref([])
 
-// 3. Creamos la función que se ejecuta al hacer clic
+// Función para navegar al formulario
 const irANuevoProyecto = () => {
-  router.push('/proyectos') // Esto te lleva a tu vista ProyectosList.vue
+  router.push('/proyectos')
 }
 
-onMounted(async () => {
+// Función limpia para traer los datos del backend
+const cargarDashboard = async () => {
   try {
-    const response = await obtenerProyectos()
-    proyectos.value = response.data
+    const proyectosObtenidos = await obtenerProyectos()
+    proyectos.value = proyectosObtenidos
   } catch (error) {
-    console.error("Error al cargar proyectos:", error)
+    console.error("Error al cargar proyectos en el dashboard:", error)
   }
+}
+
+// Se ejecuta automáticamente al entrar a la pantalla
+onMounted(() => {
+  cargarDashboard()
 })
 </script>
 
